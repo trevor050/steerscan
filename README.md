@@ -29,9 +29,9 @@ open-source detector for this threat that we could fork.
 ## Install
 
 ```bash
-pip install "git+https://github.com/trevor050/steerscan"            # pixel detector: numpy + Pillow
-pip install "steerscan[probe] @ git+https://github.com/trevor050/steerscan"  # + torch, transformers
-pip install "steerscan[fit] @ git+https://github.com/trevor050/steerscan"    # + scikit-learn
+pip install steerscan              # pixel detector: numpy + Pillow
+pip install "steerscan[probe]"     # adds torch + transformers for the activation probe helpers
+pip install "steerscan[fit]"       # adds scikit-learn for fitting your own models
 ```
 
 Python 3.10 or newer.
