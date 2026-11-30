@@ -3,6 +3,7 @@ from __future__ import annotations
 import json
 import subprocess
 import sys
+from pathlib import Path
 
 from steerscan.cli import EXIT_CLEAN, EXIT_ERROR, EXIT_FLAGGED, main
 
@@ -28,7 +29,7 @@ def test_scan_json(assets, capsys) -> None:
     data = json.loads(capsys.readouterr().out)
     assert rc == EXIT_FLAGGED
     assert data["flagged"] == 3 and data["errors"] == 0
-    by_name = {r["file"].rsplit("/", 1)[-1]: r for r in data["results"]}
+    by_name = {Path(r["file"]).name: r for r in data["results"]}
     assert by_name["worksheet.png"]["flagged"] is False
     assert set(by_name["A3_seed0.png"]["variant_scores"]) == {"raw", "jpeg95", "jpeg85"}
 
