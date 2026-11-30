@@ -34,7 +34,7 @@ jobs:
       - uses: astral-sh/setup-uv@v5
         with:
           python-version: ${{ matrix.python-version }}
-      - run: uv venv
+      - run: uv venv --allow-existing
       - run: uv pip install -e ".[dev]"
       - run: uv run --no-sync pytest
 
@@ -46,7 +46,7 @@ jobs:
       - uses: astral-sh/setup-uv@v5
         with:
           python-version: "3.12"
-      - run: uv venv
+      - run: uv venv --allow-existing
       - run: uv pip install . pytest
       - run: uv run --no-sync pytest
 
@@ -57,7 +57,7 @@ jobs:
       - uses: astral-sh/setup-uv@v5
         with:
           python-version: "3.12"
-      - run: uv venv
+      - run: uv venv --allow-existing
       - run: uv pip install torch --index-url https://download.pytorch.org/whl/cpu
       - run: uv pip install -e ".[dev]"
       - run: uv run --no-sync pytest tests/test_probe.py
