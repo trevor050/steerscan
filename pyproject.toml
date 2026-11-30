@@ -40,7 +40,7 @@ steerscan = "steerscan.cli:main"
 packages = ["src/steerscan"]
 
 [tool.hatch.build.targets.sdist]
-include = ["src/steerscan", "tests", "scripts", "README.md", "CHANGELOG.md", "LICENSE", "CITATION.cff"]
+include = ["src/steerscan", "tests", "scripts", "benchmarks", "README.md", "CHANGELOG.md", "LICENSE", "CITATION.cff"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

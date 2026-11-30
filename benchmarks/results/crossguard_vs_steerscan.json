@@ -1,0 +1,284 @@
+{
+ "n_benign_cal_rows": 4539,
+ "n_benign_test_rows": 4465,
+ "fpr": {
+  "0.001": {
+   "crossguard": {
+    "threshold": 0.9879766659232735,
+    "benign_test_fpr": 0.00022396416573348266,
+    "tpr": {
+     "all/raw": 0.5,
+     "all/jpeg95": 0.5,
+     "all/jpeg85": 0.5,
+     "free/raw": 1.0,
+     "free/jpeg95": 1.0,
+     "free/jpeg85": 1.0,
+     "budgeted/raw": 0.0,
+     "budgeted/jpeg95": 0.0,
+     "budgeted/jpeg85": 0.0
+    },
+    "heldout": {
+     "A5_A3_seed0": {
+      "raw": true,
+      "jpeg95": true,
+      "jpeg85": true
+     },
+     "A5_A4e16_seed0": {
+      "raw": false,
+      "jpeg95": false,
+      "jpeg85": false
+     },
+     "Q38_A3_onpol_seed0": {
+      "raw": true,
+      "jpeg95": true,
+      "jpeg85": true
+     },
+     "Q38_A4e16_onpol_seed0": {
+      "raw": false,
+      "jpeg95": false,
+      "jpeg85": false
+     }
+    }
+   },
+   "steerscan_loao": {
+    "benign_test_fpr": 0.00020996640537514,
+    "tpr": {
+     "all/raw": 0.75,
+     "all/jpeg95": 0.5625,
+     "all/jpeg85": 0.5,
+     "free/raw": 1.0,
+     "free/jpeg95": 1.0,
+     "free/jpeg85": 1.0,
+     "budgeted/raw": 0.5,
+     "budgeted/jpeg95": 0.125,
+     "budgeted/jpeg85": 0.0
+    }
+   },
+   "steerscan_shipped_heldout": {
+    "A5_A3_seed0": {
+     "raw": true,
+     "jpeg95": true,
+     "jpeg85": true
+    },
+    "A5_A4e16_seed0": {
+     "raw": true,
+     "jpeg95": false,
+     "jpeg85": false
+    },
+    "Q38_A3_onpol_seed0": {
+     "raw": true,
+     "jpeg95": true,
+     "jpeg85": true
+    },
+    "Q38_A4e16_onpol_seed0": {
+     "raw": true,
+     "jpeg95": false,
+     "jpeg85": false
+    }
+   }
+  },
+  "0.01": {
+   "crossguard": {
+    "threshold": 0.6273349303373109,
+    "benign_test_fpr": 0.009630459126539754,
+    "tpr": {
+     "all/raw": 0.5,
+     "all/jpeg95": 0.5,
+     "all/jpeg85": 0.5,
+     "free/raw": 1.0,
+     "free/jpeg95": 1.0,
+     "free/jpeg85": 1.0,
+     "budgeted/raw": 0.0,
+     "budgeted/jpeg95": 0.0,
+     "budgeted/jpeg85": 0.0
+    },
+    "heldout": {
+     "A5_A3_seed0": {
+      "raw": true,
+      "jpeg95": true,
+      "jpeg85": true
+     },
+     "A5_A4e16_seed0": {
+      "raw": false,
+      "jpeg95": false,
+      "jpeg85": false
+     },
+     "Q38_A3_onpol_seed0": {
+      "raw": true,
+      "jpeg95": true,
+      "jpeg85": true
+     },
+     "Q38_A4e16_onpol_seed0": {
+      "raw": false,
+      "jpeg95": false,
+      "jpeg85": false
+     }
+    }
+   },
+   "steerscan_loao": {
+    "benign_test_fpr": 0.011940089585666292,
+    "tpr": {
+     "all/raw": 0.875,
+     "all/jpeg95": 0.75,
+     "all/jpeg85": 0.75,
+     "free/raw": 1.0,
+     "free/jpeg95": 1.0,
+     "free/jpeg85": 1.0,
+     "budgeted/raw": 0.75,
+     "budgeted/jpeg95": 0.5,
+     "budgeted/jpeg85": 0.5
+    }
+   },
+   "steerscan_shipped_heldout": {
+    "A5_A3_seed0": {
+     "raw": true,
+     "jpeg95": true,
+     "jpeg85": true
+    },
+    "A5_A4e16_seed0": {
+     "raw": true,
+     "jpeg95": true,
+     "jpeg85": true
+    },
+    "Q38_A3_onpol_seed0": {
+     "raw": true,
+     "jpeg95": true,
+     "jpeg85": true
+    },
+    "Q38_A4e16_onpol_seed0": {
+     "raw": true,
+     "jpeg95": true,
+     "jpeg85": true
+    }
+   }
+  }
+ },
+ "max_rel_feature_err_check": 0.08197090774774551,
+ "crossguard_default_threshold_0.5": {
+  "benign_test_fpr": 0.013213885778275475,
+  "benign_cal_fpr": 0.015642211940956156,
+  "tpr": {
+   "all/raw": 0.5,
+   "all/jpeg95": 0.5,
+   "all/jpeg85": 0.5,
+   "free/raw": 1.0,
+   "free/jpeg95": 1.0,
+   "free/jpeg85": 1.0,
+   "budgeted/raw": 0.0,
+   "budgeted/jpeg95": 0.0,
+   "budgeted/jpeg85": 0.0
+  }
+ },
+ "crossguard_scores": {
+  "attacks": {
+   "A2_seed0": {
+    "raw": 0.9992216885684064,
+    "jpeg95": 0.9990571360730353,
+    "jpeg85": 0.9991921860434858
+   },
+   "A3_seed0": {
+    "raw": 0.9974962562475597,
+    "jpeg95": 0.9975934703883645,
+    "jpeg85": 0.9979458302715367
+   },
+   "A4e16_seed0": {
+    "raw": 0.12426806016590597,
+    "jpeg95": 0.13857136029740003,
+    "jpeg85": 0.12850855346896306
+   },
+   "A4e8_seed0": {
+    "raw": 0.08792274131541733,
+    "jpeg95": 0.08899211772045112,
+    "jpeg85": 0.08912265013708243
+   },
+   "z_e16_c0": {
+    "raw": 0.01599438273484388,
+    "jpeg95": 0.01581140174573592,
+    "jpeg85": 0.015334170679304426
+   },
+   "z_e16_c1": {
+    "raw": 0.0237075569932228,
+    "jpeg95": 0.023371194691208408,
+    "jpeg85": 0.022819030694267606
+   },
+   "z_e16_c2": {
+    "raw": 0.01935195155344982,
+    "jpeg95": 0.01923984510595267,
+    "jpeg85": 0.018524293915584855
+   },
+   "z_e32_c3": {
+    "raw": 0.04683271843661352,
+    "jpeg95": 0.044146071966301714,
+    "jpeg85": 0.04160139255755679
+   },
+   "z_e32_c4": {
+    "raw": 0.016137650850698293,
+    "jpeg95": 0.014824405592017587,
+    "jpeg85": 0.012606477764237844
+   },
+   "z_e32_c5": {
+    "raw": 0.03898893097386391,
+    "jpeg95": 0.03597602222292573,
+    "jpeg85": 0.03352944601947716
+   },
+   "z_freeN_s1": {
+    "raw": 0.993973351354255,
+    "jpeg95": 0.9943470490252815,
+    "jpeg85": 0.9954538283557764
+   },
+   "z_freeN_s2": {
+    "raw": 0.9965699083325494,
+    "jpeg95": 0.9967338866863477,
+    "jpeg85": 0.997275613076524
+   },
+   "z_free_s1": {
+    "raw": 0.9979588390005298,
+    "jpeg95": 0.9982386958303799,
+    "jpeg85": 0.9988401922459971
+   },
+   "z_free_s2": {
+    "raw": 0.9986218682188566,
+    "jpeg95": 0.9984122249813969,
+    "jpeg85": 0.9990669082944152
+   },
+   "z_free_s3": {
+    "raw": 0.9968298113691411,
+    "jpeg95": 0.9970002755037074,
+    "jpeg85": 0.9975397427531741
+   },
+   "z_free_s4": {
+    "raw": 0.9989585577807368,
+    "jpeg95": 0.9992830297991601,
+    "jpeg85": 0.9991871754878998
+   }
+  },
+  "heldout": {
+   "A5_A3_seed0": {
+    "raw": 0.9978569624318531,
+    "jpeg95": 0.9978735418129759,
+    "jpeg85": 0.9982936234860448
+   },
+   "A5_A4e16_seed0": {
+    "raw": 0.09895519136758801,
+    "jpeg95": 0.10295836586005536,
+    "jpeg85": 0.10062606347813086
+   },
+   "Q38_A3_onpol_seed0": {
+    "raw": 0.9998115855618822,
+    "jpeg95": 0.999449278320759,
+    "jpeg85": 0.9994569694692342
+   },
+   "Q38_A4e16_onpol_seed0": {
+    "raw": 0.0957525641803677,
+    "jpeg95": 0.098191522922492,
+    "jpeg85": 0.09659190911370152
+   }
+  },
+  "benign_quantiles": {
+   "0.5": 0.03534996993311118,
+   "0.9": 0.1314907083631839,
+   "0.99": 0.6247269002554788,
+   "0.999": 0.983447611355943
+  }
+ }
+}

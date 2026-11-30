@@ -76,14 +76,17 @@ def main() -> None:
             sa = arc.X.astype(np.float64) @ w + b
             for f in (0.001, 0.01):
                 t = np.quantile(sa[b_cal], 1 - f)
+                fam = "budgeted" if a.startswith(("A4", "z_e")) else "free"
                 for v in ("raw", "jpeg95", "jpeg85"):
-                    res[f"{f:g}"].setdefault(v, []).append(float((sa[held & (arc.variant == v)] > t).mean()))
+                    hit = float((sa[held & (arc.variant == v)] > t).mean())
+                    res[f"{f:g}"].setdefault(v, []).append(hit)
+                    res[f"{f:g}"].setdefault(f"{fam}/{v}", []).append(hit)
                 fprs_test[f"{f:g}"].append(float((sa[b_te] > t).mean()))
             print("  loao", a, "done", flush=True)
         for k in res:
             print(
                 f"[LOAO tier A] target {k}: test FPR mean {np.mean(fprs_test[k]):.4%}; TPR "
-                + ", ".join(f"{v} {np.mean(x):.2f}" for v, x in res[k].items())
+                + ", ".join(f"{v} {np.mean(x):.2f} (n={len(x)})" for v, x in res[k].items())
             )
 
     if args.out:
