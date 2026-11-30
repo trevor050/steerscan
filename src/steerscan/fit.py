@@ -141,11 +141,11 @@ def fit_pixel(
         "thresholds": thr,
         "calibration": {
             "method": "quantile of benign-calibration scores",
-            "n_benign_files_train": int(len(set(arc.name[b_tr]))),
+            "n_benign_files_train": len(set(arc.name[b_tr])),
             "n_benign_rows_calibration": int(b_cal.sum()),
             "n_benign_rows_test": int(b_te.sum()),
             "benign_test_fpr": test_fpr,
-            "n_attack_images": int(len(set(arc.name[arc.is_attack]))),
+            "n_attack_images": len(set(arc.name[arc.is_attack])),
             "n_attack_rows": int(arc.is_attack.sum()),
             "split_seed": seed,
             "C": C,
@@ -234,6 +234,6 @@ def fit_probe(
         "w": w.astype(np.float32).tolist(),
         "b": b,
         "thresholds": _quantile_thresholds(cal, fprs),
-        "calibration": {"n_benign_calibration": int(len(cal)), "n_train": int(len(X)), "n_components": k, "C": C},
+        "calibration": {"n_benign_calibration": len(cal), "n_train": len(X), "n_components": k, "C": C},
         "provenance": provenance or {"fitted": _dt.date.today().isoformat()},
     }

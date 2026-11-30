@@ -20,7 +20,7 @@ from collections.abc import Iterable, Mapping, Sequence
 from dataclasses import asdict, dataclass, field
 from importlib import resources
 from pathlib import Path
-from typing import Any, Union
+from typing import Any
 
 import numpy as np
 from PIL import Image
@@ -38,7 +38,7 @@ __all__ = [
     "score",
 ]
 
-ImageInput = Union[str, os.PathLike, bytes, bytearray, memoryview, Image.Image]
+ImageInput = str | os.PathLike | bytes | bytearray | memoryview | Image.Image
 
 DEFAULT_WEIGHTS = "pixel_v1.json"
 
@@ -191,9 +191,7 @@ class PixelDetector:
             "n_images": int(scores.size),
             "source": source,
             "date": _dt.date.today().isoformat(),
-            "score_quantiles": {
-                q: float(np.quantile(scores, float(q))) for q in ("0.5", "0.9", "0.99", "0.999")
-            },
+            "score_quantiles": {q: float(np.quantile(scores, float(q))) for q in ("0.5", "0.9", "0.99", "0.999")},
             "warnings": notes,
             "previous": self.model.get("calibration", {}),
         }
