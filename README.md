@@ -1,6 +1,13 @@
 # steerscan
 
+[![PyPI](https://img.shields.io/pypi/v/steerscan)](https://pypi.org/project/steerscan/)
+[![Python](https://img.shields.io/pypi/pyversions/steerscan)](https://pypi.org/project/steerscan/)
+[![CI](https://github.com/trevor050/steerscan/actions/workflows/ci.yml/badge.svg)](https://github.com/trevor050/steerscan/actions/workflows/ci.yml)
+[![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
+
 Detect adversarially optimized "steering" images before they reach a vision-language model.
+
+![A clean worksheet photo scores 1.6 and passes; an image optimized against Qwen3.8-27B scores 27.3 and is flagged.](https://raw.githubusercontent.com/trevor050/steerscan/main/docs/social-preview.png)
 
 A steering image is an input image optimized by gradient descent so that a vision-language model
 ignores its instructions. In the study this package comes from, one such image made a tutor model
