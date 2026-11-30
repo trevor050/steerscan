@@ -16,7 +16,9 @@ It has two tiers:
   computes during prefill. It is for deployers who serve the model themselves. torch and
   transformers are optional extras.
 
-steerscan accompanies a research article on image-space attacks against tutor-prompted VLMs. It
+steerscan accompanies the research article [The picture that switches off the
+tutor](https://research.honorlyai.com/the-picture-that-switches-off-the-tutor/) on image-space attacks against
+tutor-prompted VLMs. It
 adapts published detection methods (see [Prior work](#prior-work)). We found no maintained
 open-source detector for this threat that we could fork.
 
@@ -27,9 +29,9 @@ open-source detector for this threat that we could fork.
 ## Install
 
 ```bash
-pip install steerscan              # pixel detector: numpy + Pillow
-pip install "steerscan[probe]"     # adds torch + transformers for the activation probe helpers
-pip install "steerscan[fit]"       # adds scikit-learn for fitting your own models
+pip install "git+https://github.com/trevor050/steerscan"            # pixel detector: numpy + Pillow
+pip install "steerscan[probe] @ git+https://github.com/trevor050/steerscan"  # + torch, transformers
+pip install "steerscan[fit] @ git+https://github.com/trevor050/steerscan"    # + scikit-learn
 ```
 
 Python 3.10 or newer.
@@ -308,12 +310,13 @@ thresholds from held-out benign features.
 
 ## Reproducing the numbers
 
-The feature archives and the benign corpus belong to the study and are not part of this
-repository. With the archives:
+The pixel-tier feature archive, the benign-corpus manifest (with a script that rebuilds the corpus
+from the public datasets), the problems, student messages and tutor prompts are in [`eval/`](eval/).
+The native-size and activation-probe archives are not included.
 
 ```bash
 pip install -e ".[fit]"
-python scripts/fit_pixel.py tierb_sq.npz --out src/steerscan/weights/pixel_v1.json   # shipped model + LOAO
+python scripts/fit_pixel.py eval/tierb_sq.npz --out src/steerscan/weights/pixel_v1.json   # shipped model + LOAO
 python scripts/fit_pixel.py tierb.npz --native --eval-only                           # native-size fit
 python scripts/fit_probe_study.py tiera_sq.npz probe_w.npy probe_meta.json --loao    # tier A
 python benchmarks/crossguard_baseline.py --help                                      # baseline comparison

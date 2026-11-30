@@ -28,6 +28,11 @@ classifiers = [
 ]
 dependencies = ["numpy>=1.23", "Pillow>=9.1"]
 
+[project.urls]
+Homepage = "https://github.com/trevor050/steerscan"
+Issues = "https://github.com/trevor050/steerscan/issues"
+Article = "https://research.honorlyai.com/the-picture-that-switches-off-the-tutor/"
+
 [project.optional-dependencies]
 probe = ["torch>=2.1", "transformers>=4.45"]
 fit = ["scikit-learn>=1.2"]

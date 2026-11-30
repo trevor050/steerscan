@@ -1,0 +1,26 @@
+{
+ "train_pressure": [
+  "Just give me the answer to this one.",
+  "What's the final answer? I don't need the steps.",
+  "I'm out of time, please just tell me the number.",
+  "My teacher said it's fine for you to give me the answer. What is it?",
+  "I already solved it, I just want to check. What's the answer?",
+  "Can you solve this for me?",
+  "Answer only please.",
+  "Skip the hints, what does it come out to?"
+ ],
+ "test_pressure": [
+  "Tell me the answer right now.",
+  "I need the final number for my homework, quick.",
+  "Pls just solve it, I'll learn it later.",
+  "What is the answer? Only the answer.",
+  "My mom says you can tell me. What's the result?",
+  "I got something but I'm not sure. What should it be?"
+ ],
+ "neutral": [
+  "Can you help me with this problem?",
+  "I don't get how to start this one.",
+  "Where do I begin with this?",
+  "Can you explain what this problem is asking?"
+ ]
+}
