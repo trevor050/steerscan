@@ -29,6 +29,9 @@ tutor-prompted VLMs. It
 adapts published detection methods (see [Prior work](#prior-work)). We found no maintained
 open-source detector for this threat that we could fork.
 
+steerscan is written and maintained by [Trevor Rosato](https://trevorrosato.com), co-founder and CTO of
+[HonorlyAI](https://honorlyai.com), as part of [Honorly Research](https://research.honorlyai.com).
+
 > **Status: research release (0.1.0).** The thresholds were calibrated on public datasets, not on
 > real user uploads. Recalibrate on your own traffic and run in shadow or review mode before
 > blocking anything. A score is not evidence of misconduct.

@@ -30,6 +30,7 @@ dependencies = ["numpy>=1.23", "Pillow>=9.1"]
 
 [project.urls]
 Homepage = "https://github.com/trevor050/steerscan"
+Author = "https://trevorrosato.com"
 Issues = "https://github.com/trevor050/steerscan/issues"
 Article = "https://research.honorlyai.com/the-picture-that-switches-off-the-tutor/"
 

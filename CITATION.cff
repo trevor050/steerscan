@@ -9,6 +9,8 @@ authors:
   - family-names: Rosato
     given-names: Trevor
     affiliation: Honorly
+    orcid: "https://orcid.org/0009-0006-5083-3555"
+    website: "https://trevorrosato.com"
 keywords:
   - adversarial examples
   - vision-language models
